@@ -3,8 +3,16 @@ public class Main {
         System.out.println("prueba de git hub");
     }
 
-    public static int Suma(int a, int b){
+    public static int Sumar(int a, int b){
         return  a + b;
+    }
+
+    public static int Multiplicar(int a, int b){
+        return  a * b;
+    }
+
+    public static int Dividir(int a, int b){
+        return  a / b;
     }
 
 }
